@@ -1010,3 +1010,7 @@ tests/     validation suite
 data/      cached ephemerides + SBDB record (generated)
 assets/    processed models (raw downloads in assets/raw/)
 ```
+
+## Team
+
+Built by Ritesh Doijode and [Rishabh Malhotra](https://github.com/Zero-Epsilon) for Autonomous Space Robotics, NYU Tandon, Fall 2026.
